@@ -3,7 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@yield('title', 'Tasty Food')</title>
+    <meta name="keywords" content="@yield('meta_keywords', 'resep masakan, kuliner, makanan lezat, inspirasi kuliner, resep tradisional, resep modern')">
+    <meta name="description" content="@yield('meta_description', 'Tasty Food adalah platform kuliner yang menyediakan berbagai resep masakan lezat dan inspirasi kuliner untuk semua orang.')">
+    <title>@yield('title', 'Tasty Food Platform Kuliner Makanan Lezat')</title>
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
