@@ -17,6 +17,7 @@ class AdminSeeder extends Seeder
             [
                 'name' => 'Admin',
                 'password' => 'w3erty99a',
+                'role' => 'admin',
             ]
         );
     }
